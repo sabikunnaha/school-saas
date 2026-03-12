@@ -16,13 +16,4 @@ createRoot(document.getElementById('root')).render(
   </ThemeProvider>
 )
 
-// ReactDOM.createRoot(document.getElementById("root")).render(
-//   <React.StrictMode>
-//     <ThemeProvider>
-//       <SidebarProvider>
-//         <RouterProvider router={router} />
-//       </SidebarProvider>
-//     </ThemeProvider>
-//   </React.StrictMode>
-// );
 

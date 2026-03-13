@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
-import sidebarLogo from "../../assets/Images/sidebarLogo.avif";
+import sidebarLogo from  '../../assets/Images/sidebarLogo.avif'
 import { useTheme } from "../../context/ThemeContaxt";
 import { useSidebar } from "../../context/SidebarContaxt";
 import { sidebarMenu } from "../../Data/sidebarMenu";
@@ -62,14 +62,14 @@ const Sidebar = ({ role }) => {
           ${isExpanded ? "justify-between" : "justify-center"}`}
                 >
                     {isExpanded && (
-                        <img src={sidebarLogo} alt="Logo" className="w-10 h-10 rounded-full ml-4" />
+                        <img src={sidebarLogo} alt="Logo" className="w-11 h-11 rounded-full ml-4" />
                     )}
 
-                    <button onClick={toggleSidebar} className="hidden md:block text-xl text-gray-700">
+                    <button onClick={toggleSidebar} className="hidden md:block text-xl text-gray-800">
                         {open ? "×" : "☰"}
                     </button>
 
-                    <button onClick={toggleMobileSidebar} className="md:hidden text-xl text-gray-700">
+                    <button onClick={toggleMobileSidebar} className="md:hidden text-xl text-gray-800">
                         ×
                     </button>
                 </div>

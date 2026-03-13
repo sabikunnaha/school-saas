@@ -11,9 +11,6 @@ import {
   FiMoon,
   FiSun,
   FiShoppingCart,
-  FiSettings,
-  FiUsers,
-  FiLogOut,
   FiChevronRight,
 } from "react-icons/fi";
 import { GiBookAura } from "react-icons/gi";
